@@ -3,6 +3,8 @@
 // $45,200, down ~15% in a day and ~23% in a week after the flush to
 // $42,000. Call: an oversold bounce to $47,000 next, as the panic
 // flush washed out sellers and dip buyers step in.
+// Revision (review pass): re-checked the 160-char gate locally — 149 chars,
+// entry text unchanged.
 // Writes one original BTC call to /output/entry.txt.
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 
